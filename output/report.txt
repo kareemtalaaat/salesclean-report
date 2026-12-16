@@ -1,0 +1,39 @@
+SalesClean report
+=================
+Rows read: 15
+Valid rows: 9
+Rejected rows: 6
+Paid rows: 7
+Paid revenue (EGP): 11921.50
+Average paid order value (EGP): 1703.07
+Largest paid order: T1010 (3700.00 EGP)
+Top customer by paid revenue: Salma Nabil (3700.00 EGP)
+Distinct customers among valid rows: 7
+
+Valid rows per status
+---------------------
+paid: 7
+pending: 1
+refunded: 1
+cancelled: 0
+
+Paid revenue by city
+--------------------
+Alexandria: 5651.50
+Cairo: 3820.00
+Giza: 2450.00
+
+Paid revenue by month
+---------------------
+2025-01: 4241.50
+2025-02: 6250.00
+2025-03: 1430.00
+
+Paid revenue by product
+-----------------------
+Headphones: 5550.00
+Keyboard: 1950.00
+Phone Case: 1430.00
+Power Bank: 1951.50
+USB-C Cable: 600.00
+Wireless Mouse: 440.00
