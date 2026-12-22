@@ -5,7 +5,7 @@ The raw CSV mixes capitalisation, padding spaces and a price written as
 never modified: cleaning returns new dictionaries.
 """
 
-TEXT_FIELDS = ("transaction_id", "date", "customer_name", "city", "product", "status")
+TEXT_FIELDS = ("transaction_id", "date", "customer", "city", "product", "status")
 
 
 def clean_price_text(value):
@@ -17,11 +17,11 @@ def clean_price_text(value):
 def clean_row(raw_row):
     """Return a cleaned copy of one CSV row.
 
-    Text fields are stripped, customer_name and city are title-cased,
+    Text fields are stripped, customer and city are title-cased,
     status is lower-cased and unit_price becomes numeric-ready text.
     """
     row = {field: (raw_row.get(field) or "").strip() for field in TEXT_FIELDS}
-    row["customer_name"] = row["customer_name"].title()
+    row["customer"] = row["customer"].title()
     row["city"] = row["city"].title()
     row["status"] = row["status"].lower()
     row["quantity"] = (raw_row.get("quantity") or "").strip()

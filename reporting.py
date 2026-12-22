@@ -35,10 +35,10 @@ def largest_paid_order(valid_rows):
 
 
 def top_customer(valid_rows):
-    """Return (customer_name, revenue) of the customer with the most paid revenue."""
+    """Return (customer, revenue) of the customer with the most paid revenue."""
     totals = {}
     for row in paid_rows(valid_rows):
-        totals[row["customer_name"]] = totals.get(row["customer_name"], 0.0) + row["line_total"]
+        totals[row["customer"]] = totals.get(row["customer"], 0.0) + row["line_total"]
     if not totals:
         return ("", 0.0)
     name = max(totals, key=lambda key: (totals[key], key))
@@ -47,7 +47,7 @@ def top_customer(valid_rows):
 
 def distinct_customers(valid_rows):
     """Number of different customers among the valid rows."""
-    return len({row["customer_name"] for row in valid_rows})
+    return len({row["customer"] for row in valid_rows})
 
 
 def counts_by_status(valid_rows):

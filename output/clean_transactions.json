@@ -1,101 +1,101 @@
 [
   {
-    "transaction_id": "T1001",
-    "date": "2025-01-05",
-    "customer_name": "Karim",
+    "transaction_id": "T001",
+    "date": "2024-03-01",
+    "customer": "Mona",
     "city": "Cairo",
-    "product": "Wireless Mouse",
+    "product": "Keyboard",
     "status": "paid",
     "quantity": 2,
-    "unit_price": 220.0,
-    "line_total": 440.0
+    "unit_price": 450.0,
+    "line_total": 900.0
   },
   {
-    "transaction_id": "T1002",
-    "date": "2025-01-09",
-    "customer_name": "Mona Adel",
+    "transaction_id": "T002",
+    "date": "2024-03-01",
+    "customer": "Karim",
     "city": "Giza",
-    "product": "Headphones",
+    "product": "Mouse",
     "status": "paid",
-    "quantity": 1,
-    "unit_price": 1850.0,
-    "line_total": 1850.0
-  },
-  {
-    "transaction_id": "T1003",
-    "date": "2025-01-12",
-    "customer_name": "Hana Said",
-    "city": "Cairo",
-    "product": "Wireless Mouse",
-    "status": "pending",
     "quantity": 1,
     "unit_price": 220.0,
     "line_total": 220.0
   },
   {
-    "transaction_id": "T1004",
-    "date": "2025-01-18",
-    "customer_name": "Youssef Samir",
+    "transaction_id": "T003",
+    "date": "2024-03-02",
+    "customer": "Salma",
     "city": "Alexandria",
-    "product": "Power Bank",
+    "product": "Monitor",
     "status": "paid",
-    "quantity": 3,
-    "unit_price": 650.5,
-    "line_total": 1951.5
+    "quantity": 1,
+    "unit_price": 3200.5,
+    "line_total": 3200.5
   },
   {
-    "transaction_id": "T1006",
-    "date": "2025-02-03",
-    "customer_name": "Nour Hassan",
+    "transaction_id": "T004",
+    "date": "2024-03-02",
+    "customer": "Omar",
     "city": "Cairo",
+    "product": "Keyboard",
+    "status": "refunded",
+    "quantity": 3,
+    "unit_price": 450.0,
+    "line_total": 1350.0
+  },
+  {
+    "transaction_id": "T008",
+    "date": "2024-03-04",
+    "customer": "Laila",
+    "city": "Alexandria",
+    "product": "Headset",
+    "status": "pending",
+    "quantity": 4,
+    "unit_price": 300.0,
+    "line_total": 1200.0
+  },
+  {
+    "transaction_id": "T009",
+    "date": "2024-03-05",
+    "customer": "Ahmed",
+    "city": "Giza",
+    "product": "Monitor",
+    "status": "paid",
+    "quantity": 2,
+    "unit_price": 3200.5,
+    "line_total": 6401.0
+  },
+  {
+    "transaction_id": "T011",
+    "date": "2024-04-01",
+    "customer": "Mona",
+    "city": "Cairo",
+    "product": "Headset",
+    "status": "paid",
+    "quantity": 1,
+    "unit_price": 300.0,
+    "line_total": 300.0
+  },
+  {
+    "transaction_id": "T012",
+    "date": "2024-04-01",
+    "customer": "Sara",
+    "city": "Alexandria",
+    "product": "Mouse",
+    "status": "cancelled",
+    "quantity": 5,
+    "unit_price": 220.0,
+    "line_total": 1100.0
+  },
+  {
+    "transaction_id": "T013",
+    "date": "2024-04-02",
+    "customer": "Karim",
+    "city": "Giza",
     "product": "Keyboard",
     "status": "paid",
     "quantity": 2,
-    "unit_price": 975.0,
-    "line_total": 1950.0
-  },
-  {
-    "transaction_id": "T1008",
-    "date": "2025-02-11",
-    "customer_name": "Ziad Fathy",
-    "city": "Giza",
-    "product": "USB-C Cable",
-    "status": "paid",
-    "quantity": 5,
-    "unit_price": 120.0,
-    "line_total": 600.0
-  },
-  {
-    "transaction_id": "T1009",
-    "date": "2025-02-14",
-    "customer_name": "Youssef Samir",
-    "city": "Giza",
-    "product": "Power Bank",
-    "status": "refunded",
-    "quantity": 1,
-    "unit_price": 650.5,
-    "line_total": 650.5
-  },
-  {
-    "transaction_id": "T1010",
-    "date": "2025-02-20",
-    "customer_name": "Salma Nabil",
-    "city": "Alexandria",
-    "product": "Headphones",
-    "status": "paid",
-    "quantity": 2,
-    "unit_price": 1850.0,
-    "line_total": 3700.0
-  },
-  {
-    "transaction_id": "T1012",
-    "date": "2025-03-02",
-    "customer_name": "Mona Adel",
-    "city": "Cairo",
-    "product": "Phone Case",
-    "status": "paid",
-    "quantity": 4,
-    "unit_price": 357.5,
-    "line_total": 1430.0
+    "unit_price": 450.0,
+    "line_total": 900.0
   }
 ]

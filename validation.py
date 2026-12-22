@@ -29,7 +29,7 @@ def validate_row(row, seen_ids):
     quantity = _to_int(row["quantity"])
     unit_price = _to_float(row["unit_price"])
 
-    if not row["customer_name"]:
+    if not row["customer"]:
         raise ValueError("missing customer")
     if quantity <= 0:
         raise ValueError(f"quantity must be positive, got {quantity}")

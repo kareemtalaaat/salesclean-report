@@ -50,7 +50,7 @@ def process_rows(cleaned_rows):
 def build_report(rows_read, valid_rows, rejected_rows):
     """Return the report as one string with every figure and the three breakdowns."""
     largest_id, largest_value = largest_paid_order(valid_rows)
-    customer_name, customer_revenue = top_customer(valid_rows)
+    customer, customer_revenue = top_customer(valid_rows)
     statuses = counts_by_status(valid_rows)
 
     lines = [
@@ -63,7 +63,7 @@ def build_report(rows_read, valid_rows, rejected_rows):
         f"Paid revenue (EGP): {paid_revenue(valid_rows):.2f}",
         f"Average paid order value (EGP): {average_paid_order(valid_rows):.2f}",
         f"Largest paid order: {largest_id} ({largest_value:.2f} EGP)",
-        f"Top customer by paid revenue: {customer_name} ({customer_revenue:.2f} EGP)",
+        f"Top customer by paid revenue: {customer} ({customer_revenue:.2f} EGP)",
         f"Distinct customers among valid rows: {distinct_customers(valid_rows)}",
         "",
         "Valid rows per status",

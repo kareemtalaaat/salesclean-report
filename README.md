@@ -43,32 +43,54 @@ The data path is built with `pathlib` from the location of `main.py`, so both co
 inside `sales_report/` or from its parent folder (`python sales_report/main.py`). If the CSV is missing the
 program prints one clear message and exits without a traceback.
 
-## Expected figures for the supplied file
+## The supplied sample file, and the answer key
+
+`data/sales_transactions.csv` is the brief's own sample, unchanged: 15 data rows, T001 to T014 plus
+a duplicate T003, 2024 dates, a `customer` column, and the odd spaces and capital letters the brief
+says to keep.
 
 | Figure | Value |
 | --- | --- |
 | Rows read | 15 |
 | Valid rows | 9 |
-| Rejected rows | 6 (row numbers 5, 7, 11, 13, 14, 15) |
-| Paid rows | 7 |
+| Rejected rows | 6 (row numbers 5, 6, 7, 10, 14, 15) |
+| Paid rows | 6 |
 | Paid revenue | 11921.50 EGP |
-| Average paid order value | 1703.07 EGP |
-| Largest paid order | T1010, 3700.00 EGP |
-| Top customer by paid revenue | Salma Nabil, 3700.00 EGP |
+| Average paid order value | 1986.92 EGP |
+| Largest paid order | T009, 6401.00 EGP |
+| Top customer by paid revenue | Ahmed, 6401.00 EGP |
 | Distinct customers among valid rows | 7 |
 
-Paid revenue by city: Alexandria 5651.50, Cairo 3820.00, Giza 2450.00.
-Paid revenue by month: 2025-01 4241.50, 2025-02 6250.00, 2025-03 1430.00.
-Paid revenue by product: Headphones 5550.00, Keyboard 1950.00, Phone Case 1430.00, Power Bank 1951.50,
-USB-C Cable 600.00, Wireless Mouse 440.00.
+Paid revenue by city: Alexandria 3200.50, Cairo 1200.00, Giza 7521.00.
+Paid revenue by month: 2024-03 10721.50, 2024-04 1200.00.
+Paid revenue by product: Headset 300.00, Keyboard 1800.00, Monitor 9601.50, Mouse 220.00.
 
-The six rejected rows are: row 5 (`quantity is not a whole number: two`), row 7 (`missing customer`), row 11
-(`price must be positive, got -357.5`), row 13 (`unknown status: shipped`), row 14
-(`duplicate transaction_id: T1006`) and row 15 (`quantity must be positive, got 0`).
+The six rejected rows, with the reason the program gives: row 5 T005 `quantity must be positive,
+got 0`; row 6 T006 `quantity is not a whole number: two`; row 7 T007 `missing customer`; row 10
+T010 `price must be positive, got -450.0`; row 14 T014 `unknown status: shipped`; row 15 T003
+`duplicate transaction_id: T003`.
 
-Note on row numbers: the brief's sample file (T001 to T014) rejects rows 5, 6, 7, 10, 14 and 15, while the
-course data pack's file (T1001 to T1015) used here rejects rows 5, 7, 11, 13, 14 and 15. The counts, the
-revenue and every other figure are the same, and the data pack's README asks for this file to be used.
+Refunded, pending and cancelled rows are valid but earn no revenue, so T004 (1350.00), T008
+(1200.00) and T012 (1100.00) are counted as valid rows and excluded from paid revenue.
+
+## Hand calculation of paid revenue
+
+The six paid rows and their line totals:
+
+| Row | Line total |
+| --- | --- |
+| T001 Keyboard 2 x 450.00 | 900.00 |
+| T002 Mouse 1 x 220.00 (price written "EGP 220") | 220.00 |
+| T003 Monitor 1 x 3200.50 | 3200.50 |
+| T009 Monitor 2 x 3200.50 | 6401.00 |
+| T011 Headset 1 x 300.00 | 300.00 |
+| T013 Keyboard 2 x 450.00 | 900.00 |
+
+900.00 + 220.00 + 3200.50 + 6401.00 + 300.00 + 900.00 = **11921.50**, and 11921.50 / 6 = 1986.9166,
+which rounds to **1986.92**. The largest single order is T009 at 6401.00, which is also the whole of
+Ahmed's paid revenue, making him the top customer.
+
+`checks.py` asserts every figure above, so running it prints `True` on all seventeen lines.
 
 ## Notes
 

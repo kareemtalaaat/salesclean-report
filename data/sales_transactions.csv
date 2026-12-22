@@ -1,16 +1,16 @@
-transaction_id,date,customer_name,city,product,quantity,unit_price,status
-T1001,2025-01-05, Karim ,cairo ,Wireless Mouse,2,EGP 220,Paid
-T1002,2025-01-09,Mona Adel,Giza,Headphones,1,1850.00,paid
-T1003,2025-01-12,Hana Said,Cairo,Wireless Mouse,1,220,pending
-T1004,2025-01-18,Youssef Samir,ALEXANDRIA,Power Bank,3,650.50,PAID
-T1005,2025-01-25,Ahmed Tarek,Cairo,USB-C Cable,two,120.00,paid
-T1006,2025-02-03,Nour Hassan,Cairo,Keyboard,2,975.00,paid
-T1007,2025-02-07,,Giza,Keyboard,1,975.00,paid
-T1008,2025-02-11,Ziad Fathy,giza,USB-C Cable,5,120.00, paid
-T1009,2025-02-14,Youssef Samir,Giza,Power Bank,1,650.50,Refunded
-T1010,2025-02-20,Salma Nabil,Alexandria,Headphones,2,1850.00,Paid
-T1011,2025-02-25,Laila Mahmoud,Alexandria,Phone Case,1,-357.50,paid
-T1012,2025-03-02,Mona Adel,Cairo,Phone Case,4,357.50,paid
-T1013,2025-03-08,Tamer Ezz,Cairo,Headphones,1,1850.00,shipped
-T1006,2025-03-15,Nour Hassan,Cairo,Keyboard,2,975.00,paid
-T1014,2025-03-20,Rana Fouad,Giza,Power Bank,0,650.50,paid
+transaction_id,date,customer,city,product,quantity,unit_price,status
+T001,2024-03-01,mona,cairo,Keyboard,2,450.00,paid
+T002,2024-03-01, Karim ,GIZA,Mouse,1,EGP 220,Paid
+T003,2024-03-02,Salma,Alexandria,Monitor,1,3200.50,paid
+T004,2024-03-02,Omar,cairo,Keyboard,3,450.00,refunded
+T005,2024-03-03,Hana,Giza,Mouse,0,220.00,paid
+T006,2024-03-03,Youssef,Cairo,Headset,two,300.00,paid
+T007,2024-03-04,,Cairo,Mouse,2,220.00,paid
+T008,2024-03-04,Laila,Alexandria,Headset,4,300.00,pending
+T009,2024-03-05,Ahmed,giza,Monitor,2,3200.50,paid
+T010,2024-03-05,Nour,Cairo,Keyboard,1,-450.00,paid
+T011,2024-04-01,Mona,Cairo,Headset,1,300.00,paid
+T012,2024-04-01,Sara,Alexandria,Mouse,5,220.00,Cancelled
+T013,2024-04-02,Karim,Giza,Keyboard,2,450.00,paid
+T014,2024-04-02,Salma,Alexandria,Headset,1,300.00,shipped
+T003,2024-04-03,Salma,Alexandria,Monitor,1,3200.50,paid
