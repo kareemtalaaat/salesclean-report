@@ -1,9 +1,4 @@
-"""Row validation for the SalesClean report generator.
-
-validate_row converts the two numeric fields and applies the five business
-rules. A failed rule raises ValueError with a message that names the field and
-the raw value, so the caller can record a clear reason and keep going.
-"""
+"""Row validation for the SalesClean report generator. validate_row converts the two numeric fields and applies the five business rules. A failed rule raises ValueError with a message that names the field and the raw value, so the caller can record a clear reason and keep going."""
 
 ALLOWED_STATUSES = ("paid", "pending", "refunded", "cancelled")
 

@@ -1,11 +1,4 @@
-"""SalesClean report generator.
-
-Reads the messy sales CSV, cleans and validates every row, rejects bad rows
-with a reason instead of crashing, and writes three verified output files:
-output/report.txt, output/rejected_rows.csv and output/clean_transactions.json.
-
-Run it with: python main.py
-"""
+"""SalesClean report generator. Reads the messy sales CSV, cleans and validates every row, rejects bad rows with a reason instead of crashing, and writes three verified output files: output/report.txt, output/rejected_rows.csv and output/clean_transactions.json. Run it with: python main.py"""
 
 import csv
 import json

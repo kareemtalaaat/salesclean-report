@@ -1,11 +1,4 @@
-"""Self-checks for SalesClean: compare every figure with a hand calculation.
-
-The expected values below were worked out by hand from data/sales_transactions.csv
-before this script was run: 15 data rows, 9 valid, 6 rejected, and paid revenue
-of 11921.50 EGP. Only the actual values come from the project functions.
-
-Run it with: python checks.py
-"""
+"""Self-checks for SalesClean: compare every figure with a hand calculation. The expected values below were worked out by hand from data/sales_transactions.csv before this script was run: 15 data rows, 9 valid, 6 rejected, and paid revenue of 11921.50 EGP. Only the actual values come from the project functions. Run it with: python checks.py"""
 
 from cleaning import clean_row
 from main import DATA_FILE, load_rows, process_rows

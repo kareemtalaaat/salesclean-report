@@ -1,8 +1,4 @@
-"""Pure summary functions for the SalesClean report generator.
-
-Every function takes the list of valid rows and returns a value. No function
-here prints or reads files, so each one is easy to check on its own.
-"""
+"""Pure summary functions for the SalesClean report generator. Every function takes the list of valid rows and returns a value. No function here prints or reads files, so each one is easy to check on its own."""
 
 STATUSES = ("paid", "pending", "refunded", "cancelled")
 
